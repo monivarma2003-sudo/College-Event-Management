@@ -1,0 +1,6 @@
+College Event Registration
+
+Student Name: Monika
+Register Number: 1
+Event Name: Technical Fest
+Registration Date: 30 November 2026
