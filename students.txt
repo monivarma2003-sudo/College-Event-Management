@@ -1,0 +1,7 @@
+Student Registration Details
+
+1. Rahul - 101 - Technical Fest
+2. Priya - 102 - Cultural Fest
+3. Arjun - 103 - Sports Day
+4. Sneha - 104 - Technical Fest
+5. Kiran - 105 - Cultural Fest

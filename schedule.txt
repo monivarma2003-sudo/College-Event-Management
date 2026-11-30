@@ -1,0 +1,16 @@
+College Event Schedule
+
+1. Technical Fest
+Date: 10 December 2026
+Time: 10 AM to 4 PM
+Venue: Auditorium
+
+2. Cultural Fest
+Date: 15 December 2026
+Time: 9 AM to 5 PM
+Venue: College Ground
+
+3. Sports Day
+Date: 20 December 2026
+Time: 8 AM to 3 PM
+Venue: Sports Ground
