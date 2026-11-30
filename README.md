@@ -26,3 +26,4 @@ student registrations, and event schedules.
 
 \- GitHub
 
+Development Team: College Event Management Development Team
